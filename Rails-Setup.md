@@ -17,21 +17,39 @@ Enter command npm init, a package.json file will be generated like below
 Package.Json 
 
 {
+
   "name": "MyCoolApp",
+
   "version": "1.0.0",
+
   "description": "node app ",
+
   "main": "app.js",
+
   "scripts": {
+
   "start": "node app.js"
+
 },
+
   "repository": {
+
   "type": "git",
+
   "url": ""
+
 },
+
   "author": "",
+
   "license": "ISC",
+
   "bugs": {
+
   "url": ""
+
 },
+
   "homepage": ""
+
 }
