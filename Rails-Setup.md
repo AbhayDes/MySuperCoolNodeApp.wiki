@@ -72,7 +72,7 @@ const server = http.createServer((req, res) => {
 
   res.setHeader('Content-Type', 'text/html');
 
-  res.end('<h1>Hello World</h1>');
+  res.end('Hello World');
 
 });
 
@@ -100,7 +100,7 @@ Now, if we open http://localhost:3000/ in the browser, we will see this:
 
 Hello world
 
-STEP 2: Push to GitHub
+## **STEP 2: Push to GitHub**
 
 Now want to upload our code to GitHub. This way, we will be able to edit our code from anywhere and also deploy the committed changes to the cloud instantly.
 
@@ -111,7 +111,7 @@ Give it a name, some description, and click Create repository:
 GitHub will create a repository and give you some commands that you can run locally so that you can clone your local folder with your GitHub repository.
 
  
-In the command prompt, run below commands in this sequence.
+## **In the command prompt, run below commands in this sequence.**
 
 1.Initialize the Git repository at the root level:
 
@@ -138,7 +138,7 @@ Now you will see success message prompt.
 
 Now if you open GitHub and refresh the repository, you should be able to see the code.
 
-STEP 3: Deploy to Heroku
+## **STEP 3: Deploy to Heroku**
 
 If you don’t have an account with Heroku, you can open a free one.
 
