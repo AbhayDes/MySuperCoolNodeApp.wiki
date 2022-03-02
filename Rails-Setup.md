@@ -110,6 +110,10 @@ Give it a name, some description, and click Create repository:
 
 GitHub will create a repository and give you some commands that you can run locally so that you can clone your local folder with your GitHub repository.
 
+
+
+![image](https://user-images.githubusercontent.com/17265553/156368627-4d77c0e4-e463-4d68-adb4-f54b47ae08ad.png)
+
  
 ## **In the command prompt, run below commands in this sequence.**
 
