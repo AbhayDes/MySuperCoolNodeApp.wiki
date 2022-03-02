@@ -9,3 +9,29 @@ You will also need a GitHub account to host our code online. If you don’t have
 We will be using the Git version control system to push our changes to Github
 
 ## **STEP 1: Create the App**
+
+Create a folder on your local machine and give it a name (of your choice), say MyCoolApp.
+
+Enter command npm init, a package.json file will be generated like below
+
+Package.Json 
+
+{
+  "name": "MyCoolApp",
+  "version": "1.0.0",
+  "description": "node app ",
+  "main": "app.js",
+  "scripts": {
+  "start": "node app.js"
+},
+  "repository": {
+  "type": "git",
+  "url": ""
+},
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+  "url": ""
+},
+  "homepage": ""
+}
