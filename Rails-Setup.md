@@ -1,4 +1,4 @@
-## **In this document, we will be looking at how to deploy your NodeJS app to Heroku. **
+## In this document, we will be looking at how to deploy your NodeJS app to Heroku.
 
 In this document, we will have a basic "Hello World" app running on a public domain that can be accessed by anyone.
 
